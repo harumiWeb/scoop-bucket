@@ -1,12 +1,12 @@
 {
-    "version": "0.37.0",
+    "version": "0.38.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harumiWeb/xlflow/releases/download/v0.37.0/xlflow_windows_x86_64.zip",
+            "url": "https://github.com/harumiWeb/xlflow/releases/download/v0.38.0/xlflow_windows_x86_64.zip",
             "bin": [
                 "xlflow.exe"
             ],
-            "hash": "28298aeb8b0943da844f804ec4d4cbd0c88d53ea4f5dc97209fc690f0f33da64"
+            "hash": "7b1c2c8f600dcaaed44a5aee20efec3a11250eebf54a184ec40a4fa06debdfaa"
         }
     },
     "homepage": "https://github.com/harumiWeb/xlflow",
